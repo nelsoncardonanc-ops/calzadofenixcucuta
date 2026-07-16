@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calzado Fenix | San José deCúcuta, Norte de Santander</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white font-sans antialiased">
+
+    <header class="w-full">
+        <div class="bg-red-700 text-white text-xs py-3 px-4 flex flex-col sm:flex-row sm:justify-between items-center gap-2">
+            <div class="font-semibold">🇨🇴 Colombia • San José de Cúcuta • Norte de Santander</div>
+            <div class="font-semibold">calzadofenix.cucuta@gmail.com</div>
+            <div class="font-bold text-center uppercase tracking-[0.3em]">Calzado Fenix</div>
+            <div>
+                <a href="https://wa.me/573332604909" class="hover:text-orange-200 transition"><i class="fas fa-map-marker-alt"></i> Calle 5 # 0 - 74 E La Ceiba, Cúcuta</a>
+            </div>
+        </div>
+
+        <div class="py-8 text-center border-b border-gray-100 px-4">
+            <h1 class="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter leading-none mb-4 title-dynamic text-orange-500">
+                <span class="title-main">CALZADO</span> <span class="title-highlight">FENIX</span>
+            </h1>
+            <p class="text-gray-600 text-sm sm:text-base max-w-2xl mx-auto">Calzado cómodo, elegante y duradero para toda la familia en Cúcuta.</p>
+            
+            <ul class="flex flex-wrap justify-center items-center gap-4 sm:gap-6 md:gap-10 mt-6">
+                <li class="nav-item uppercase cursor-pointer hover:scale-110 transition-transform">Mujer</li>
+                <li class="nav-item uppercase cursor-pointer hover:scale-110 transition-transform">Hombre</li>
+                <li class="nav-item uppercase cursor-pointer hover:scale-110 transition-transform flex items-center gap-2">Niños<span class="text-xs bg-yellow-300 text-black px-2 py-1 rounded-full">En construcción</span></li>
+                <li class="nav-item uppercase cursor-pointer hover:scale-110 transition-transform italic underline font-black">Vuelta al Cole<span class="text-xs bg-yellow-300 text-black px-2 py-1 rounded-full">En construcción</span></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero-gradient min-h-[65vh] md:min-h-[80vh] flex items-center justify-start text-white px-4 py-20">
+        <div class="hero-content text-left max-w-4xl">
+            <span class="bg-white/15 px-4 py-1 rounded-full text-sm font-bold mb-4 inline-block backdrop-blur-sm">NUEVA COLECCIÓN 2026</span>
+            <h2 class="text-4xl md:text-7xl font-extrabold mb-4 text-orange-400 leading-[0.9]">ESTILO PARA <span class="block mt-2">TI CON CALIDAD</span></h2>
+            <p class="text-base sm:text-lg text-gray-100 mb-8 max-w-xl">Descubre diseños modernos para mujer, hombre y toda la familia con comodidad y estilo para cada ocasión.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-start">
+                <button id="buyWomenBtn" class="bg-white text-orange-600 px-10 py-4 font-bold text-base sm:text-lg hover:bg-gray-200 transition w-full sm:w-auto shadow-lg">COMPRAR MUJER</button>
+                <button id="buyMenBtn" class="bg-transparent border-2 border-white px-10 py-4 font-bold text-base sm:text-lg hover:bg-white hover:text-orange-600 transition w-full sm:w-auto">COMPRAR HOMBRE</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mx-auto py-16 px-4">
+        <div class="max-w-3xl mx-auto text-center mb-10">
+            <p class="uppercase tracking-[0.35em] text-sm font-semibold text-orange-500 mb-3">Explora por estilo</p>
+            <h3 class="text-3xl font-black uppercase text-orange-500">Colecciones pensadas para ti</h3>
+            <p class="text-gray-600 mt-3">Encuentra diseños modernos, cómodos y resistentes para cada ocasión.</p>
+        </div>
+        <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4"></div>
+    </section>
+
+    <section class="bg-gray-50 py-16 px-4">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-8">
+                <div class="max-w-2xl">
+                    <p class="text-sm uppercase tracking-[0.3em] text-orange-500 font-semibold">Calidad comprobada</p>
+                    <h3 class="text-2xl font-black text-orange-500 mt-2">Te ofrecemos calzado con estilo y confort en Cúcuta</h3>
+                </div>
+                <p class="text-gray-600 text-sm">Diseños para el día a día, eventos especiales y clima cambiante.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="feature-card bg-white p-5 shadow-sm rounded-2xl border border-gray-100">
+                    <div class="h-48 overflow-hidden mb-4 rounded-xl bg-gray-200">
+                        <img src="image/image2.png" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-[10px] text-red-600 font-bold uppercase tracking-[0.3em]">Bestseller</p>
+                    <h4 class="font-bold text-sm mt-2">Tenis Premium Fenix</h4>
+                    <p class="text-gray-600 text-sm mt-2">Comodidad superior y diseño moderno para tus rutinas.</p>
+                    <div class="flex items-center justify-between mt-4">
+                        <p class="font-black text-orange-600">$150.000</p>
+                        <button onclick="tienda.agregarAlCarrito({id:1, nombre:'Tenis', precio:150000})" class="bg-orange-600 text-white text-xs py-2 px-3 uppercase font-bold rounded-full hover:bg-orange-700 transition">Agregar</button>
+                    </div>
+                </div>
+                <div class="feature-card bg-white p-5 shadow-sm rounded-2xl border border-gray-100">
+                    <div class="h-48 overflow-hidden mb-4 rounded-xl bg-gray-200">
+                        <img src="image/DeportivoElastico1.png" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-[10px] text-red-600 font-bold uppercase tracking-[0.3em]">Nuevo</p>
+                    <h4 class="font-bold text-sm mt-2">Sandalias Premium</h4>
+                    <p class="text-gray-600 text-sm mt-2">Ligereza y estilo para los días más cálidos.</p>
+                    <div class="flex items-center justify-between mt-4">
+                        <p class="font-black text-orange-600">$129.900</p>
+                        <button onclick="tienda.agregarAlCarrito({id:2, nombre:'Sandalias', precio:129900})" class="bg-orange-600 text-white text-xs py-2 px-3 uppercase font-bold rounded-full hover:bg-orange-700 transition">Agregar</button>
+                    </div>
+                </div>
+                <div class="feature-card bg-white p-5 shadow-sm rounded-2xl border border-gray-100">
+                    <div class="h-48 overflow-hidden mb-4 rounded-xl bg-gray-200">
+                        <img src="image/Casual1.png" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-[10px] text-red-600 font-bold uppercase tracking-[0.3em]">Elegancia</p>
+                    <h4 class="font-bold text-sm mt-2">Tacones y estilo</h4>
+                    <p class="text-gray-600 text-sm mt-2">Perfectos para eventos formales y salidas especiales.</p>
+                    <div class="flex items-center justify-between mt-4">
+                        <p class="font-black text-orange-600">$149.900</p>
+                        <button onclick="tienda.agregarAlCarrito({id:3, nombre:'Tacones', precio:149900})" class="bg-orange-600 text-white text-xs py-2 px-3 uppercase font-bold rounded-full hover:bg-orange-700 transition">Agregar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-red-950 text-white pt-20 pb-10 px-4">
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div>
+                <h2 class="text-4xl font-black italic mb-6 text-orange-500">CALZADO FENIX</h2>
+                <p class="text-red-200 mb-6 text-sm">Orgullosamente sirviendo a Norte de Santander con calzado de alta calidad y confort.</p>
+                <div class="flex gap-4 text-2xl">
+                    <i class="fab fa-whatsapp text-green-500 cursor-pointer"></i>
+                    <i class="fab fa-instagram hover:text-red-500 cursor-pointer transition"></i>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6 text-red-500 uppercase">Atención al Cliente</h4>
+                <ul class="space-y-3 text-white text-sm">
+                    <li>Sede Cúcuta: Calle 5 # 0 - 74 E La Ceiba</li>                    
+                    <li>WhatsApp: (+57) 333 260 4909</li>
+                    <li>Correo electrónico: calzadofenix.cucuta@gmail.com</li>
+                    <li>Horario: Lun - Sáb (9am - 8pm)</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6 uppercase">Únete al Club Fenix</h4>
+                <form class="flex flex-col gap-3">
+                    <input type="email" placeholder="Tu correo electrónico" class="bg-zinc-900 border border-zinc-800 p-3 text-sm outline-none focus:border-red-600">
+                    <button class="bg-red-600 p-3 font-bold uppercase text-sm">Ir al Inicio</button>
+                </form>
+            </div>
+        </div>
+        <div class="mt-20 pt-8 border-t border-zinc-900 text-center text-white text-[10px] tracking-widest uppercase">
+            © 2026 Calzado Fenix | Hecho en San José de Cúcuta para Norte de Santander y el mundo.
+        </div>
+    </footer>
+
+    <a href="https://wa.me/573332604909" class="fixed bottom-6 right-6 bg-green-500 text-white h-14 w-14 rounded-full flex items-center justify-center shadow-2xl z-50 hover:scale-110 transition-transform">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <div id="zoomModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-50">
+        <div class="relative max-w-4xl w-full rounded-xl overflow-hidden bg-black shadow-2xl">
+            <button onclick="closeZoomModal()" class="absolute top-4 right-4 text-white text-3xl z-20">&times;</button>
+            <div class="relative overflow-hidden">
+                <img src="image/image2.png" alt="Zoom Tenis" class="w-full h-auto object-contain max-h-[90vh]">
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        function openZoomModal() {
+            const modal = document.getElementById('zoomModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeZoomModal() {
+            const modal = document.getElementById('zoomModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') closeZoomModal();
+        });
+
+        document.getElementById('zoomModal').addEventListener('click', (event) => {
+            if (event.target.id === 'zoomModal') {
+                closeZoomModal();
+            }
+        });
+    </script>
+</body>
+</html>

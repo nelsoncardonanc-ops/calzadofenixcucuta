@@ -1,0 +1,32 @@
+// types.ts - Definición de la lógica de negocio
+interface Zapato {
+    id: number;
+    nombre: string;
+    precio: number;
+    categoria: 'Mujer' | 'Hombre' | 'Infantil';
+    etiqueta: 'Bestseller' | 'Nueva Colección' | 'Clima Cálido';
+    imagen: string;
+}
+
+class TiendaIsabel {
+    private carrito: Zapato[] = [];
+    private readonly envioGratisDesde: number = 199900;
+
+    agregarProducto(producto: Zapato): void {
+        this.carrito.push(producto);
+        this.actualizarUI();
+    }
+
+    calcularTotal(): number {
+        return this.carrito.reduce((acc, p) => acc + p.precio, 0);
+    }
+
+    verificarEnvioGratis(): boolean {
+        return this.calcularTotal() >= this.envioGratisDesde;
+    }
+
+    private actualizarUI(): void {
+        const contador = document.getElementById('cart-count');
+        if (contador) contador.innerText = this.carrito.length.toString();
+    }
+}

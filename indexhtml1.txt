@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calzado Isabel | La mejor zapatería de Cúcuta</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Estilos personalizados para los "li" coloridos y variados */
+        .li-custom:nth-child(1) { color: #e63946; font-size: 1.2rem; font-weight: 800; }
+        .li-custom:nth-child(2) { color: #2a9d8f; font-size: 1rem; font-weight: 600; }
+        .li-custom:nth-child(3) { color: #f4a261; font-size: 1.1rem; font-weight: 700; }
+        .li-custom:nth-child(4) { color: #457b9d; font-size: 0.9rem; font-weight: 500; }
+        
+        /* Animación suave para las fotos */
+        .shoe-card img {
+            transition: transform 0.3s ease;
+        }
+        .shoe-card:hover img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+
+    <div class="bg-black text-white py-2 px-4 text-center text-xs md:text-sm">
+        <span class="animate-pulse">🔥 ENVÍO GRATIS EN CÚCUTA 🔥</span> Por compras mayores a $199.900
+    </div>
+
+    <nav class="border-b sticky top-0 bg-white z-50">
+        <div class="container mx-auto px-4 py-6 flex flex-col items-center">
+            <h1 class="text-5xl md:text-7xl font-black text-red-600 tracking-tighter text-center mb-4 uppercase italic">
+                CALZADO ISABEL
+            </h1>
+            
+            <ul class="flex flex-wrap justify-center gap-4 md:gap-8">
+                <li class="li-custom uppercase tracking-tighter cursor-pointer hover:underline">Mujer</li>
+                <li class="li-custom uppercase tracking-tighter cursor-pointer hover:underline">Hombre</li>
+                <li class="li-custom uppercase tracking-tighter cursor-pointer hover:underline">Niños</li>
+                <li class="li-custom uppercase tracking-tighter cursor-pointer hover:underline">Novedades</li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="container mx-auto px-4 py-12">
+        <h2 class="text-2xl font-bold mb-8 text-center md:text-left">CATÁLOGO DE TEMPORADA - CÚCUTA 2026</h2>
+        
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-8">
+            
+            <div class="shoe-card group border rounded-xl overflow-hidden shadow-sm">
+                <div class="h-48 md:h-64 bg-gray-100 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&q=80&w=400" alt="Zapato 1" class="w-full h-full object-cover">
+                </div>
+                <div class="p-4 bg-white">
+                    <p class="text-xs text-gray-500 italic">Tacones Elegantes</p>
+                    <h3 class="font-bold text-sm md:text-base">$145.000</h3>
+                </div>
+            </div>
+
+            <div class="shoe-card group border rounded-xl overflow-hidden shadow-sm">
+                <div class="h-48 md:h-64 bg-gray-100 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&q=80&w=400" alt="Zapato 2" class="w-full h-full object-cover">
+                </div>
+                <div class="p-4 bg-white">
+                    <p class="text-xs text-gray-500 italic">Tenis Urbanos</p>
+                    <h3 class="font-bold text-sm md:text-base">$189.900</h3>
+                </div>
+            </div>
+
+            <div class="shoe-card group border rounded-xl overflow-hidden shadow-sm">
+                <div class="h-48 md:h-64 bg-gray-100 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1595341888016-a392ef81b7de?auto=format&fit=crop&q=80&w=400" alt="Zapato 3" class="w-full h-full object-cover">
+                </div>
+                <div class="p-4 bg-white">
+                    <p class="text-xs text-gray-500 italic">Deportivo Running</p>
+                    <h3 class="font-bold text-sm md:text-base">$210.000</h3>
+                </div>
+            </div>
+
+            <div class="shoe-card group border rounded-xl overflow-hidden shadow-sm">
+                <div class="h-48 md:h-64 bg-gray-100 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&q=80&w=400" alt="Zapato 4" class="w-full h-full object-cover">
+                </div>
+                <div class="p-4 bg-white">
+                    <p class="text-xs text-gray-500 italic">Sandalia Fresca</p>
+                    <h3 class="font-bold text-sm md:text-base">$75.000</h3>
+                </div>
+            </div>
+
+            <div class="shoe-card border-2 border-dashed border-gray-200 rounded-xl flex items-center justify-center h-64 md:h-80 text-gray-400">
+                <p class="text-center text-xs">Espacio para Nueva Foto<br><i class="fas fa-plus-circle mt-2 text-2xl"></i></p>
+            </div>
+            <div class="shoe-card border-2 border-dashed border-gray-200 rounded-xl flex items-center justify-center h-64 md:h-80 text-gray-400">
+                <p class="text-center text-xs">Espacio para Nueva Foto</p>
+            </div>
+            <div class="shoe-card border-2 border-dashed border-gray-200 rounded-xl flex items-center justify-center h-64 md:h-80 text-gray-400">
+                <p class="text-center text-xs">Espacio para Nueva Foto</p>
+            </div>
+            <div class="shoe-card border-2 border-dashed border-gray-200 rounded-xl flex items-center justify-center h-64 md:h-80 text-gray-400">
+                <p class="text-center text-xs">Espacio para Nueva Foto</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-gray-100 py-10 px-4 mt-12 border-t">
+        <div class="container mx-auto text-center">
+            <h3 class="font-black text-2xl mb-4 text-red-600 uppercase">CALZADO ISABEL</h3>
+            <p class="text-sm text-gray-600 mb-6">📍 Av. 5 #10-20, Centro, Cúcuta</p>
+            
+            <div class="flex justify-center gap-6 text-2xl mb-8">
+                <i class="fab fa-whatsapp text-green-500 cursor-pointer"></i>
+                <i class="fab fa-instagram text-pink-500 cursor-pointer"></i>
+                <i class="fab fa-facebook text-blue-600 cursor-pointer"></i>
+            </div>
+            
+            <p class="text-[10px] text-gray-400 uppercase tracking-widest">© 2026 - Orgullosamente Cucuteños</p>
+        </div>
+    </footer>
+
+    <script>
+        // Lógica para detectar el tipo de dispositivo
+        const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+        
+        if (isMobile) {
+            console.log("Optimizando Calzado Isabel para celular...");
+            // Podríamos ajustar dinámicamente el tamaño del logo si fuera necesario
+        }
+
+        // Función para cargar más fotos dinámicamente (Simulando TypeScript)
+        function agregarNuevaFoto(url, nombre, precio) {
+            console.log(`Cargando zapato: ${nombre}`);
+            // Aquí iría la lógica para insertar más elementos en el grid
+        }
+    </script>
+</body>
+</html>
